@@ -1,0 +1,49 @@
+*{
+    font-family: sans-serif;
+}
+.color-name {
+    color: salmon;
+}
+
+.rgb {
+    color: rgb(250, 128, 114);
+    opacity: 0.7;
+}
+
+.rgba  {
+    color: rgba(250, 128, 114, 0.3);
+}
+.hexcode{
+    color: #399b7f;
+}
+
+.serif{
+    font-family: serif;
+}
+.sans-serif{
+    font-family: sans-serif;
+}
+.monospace{
+    font-family: monospace;
+}
+.fs-in-px{
+    font-size: 32px;
+}
+.fs-in-em{
+    font-size: 2em;
+}
+
+.fs-in-percent{
+    font-size: 200%;
+}
+.parent-size{
+    font-size: 20px;
+}
+
+.child-size-1{
+    font-size: 16px;
+}
+
+.child-size-2{
+    font-size: 200%;
+}

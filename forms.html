@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+</head>
+<body>
+    <h1>Forms</h1>
+    <form action="https://instagram.com" method="get">
+        <label for="full-name">Full Name</label>
+        <input type="text" name="full_name" id="full-name" required placeholder="First Name Last Name" size="30">
+
+        <br>
+
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" maxlength="25" minlength="8">
+
+        <br>
+
+        <label for="age">Age:</label>
+        <input type="number" name="age" id="age" max="70" min="18">
+
+        <br>
+        <label for="birthday">Birthday:</label>
+        <input type="date" name="birthday" id="birthday">
+
+        <br>
+        <label for="email">Email Address:</label>
+        <input type="email" name="email" id="email">
+
+        <br>
+        <label for="comments">Comments:</label>
+        <textarea name="comments" id="comments" rows="10" cols="30" placeholder="Type your comments here..."></textarea>
+
+        <!-- Radio Button -->
+         <div>
+            <p>Please choose your favorite music genre:</p>
+            <input type="radio" name="genre" id="rock" value="rock">
+            <label for="rock">Rock</label>
+
+            <input type="radio" name="genre" id="jpop" value="jpop">
+            <label for="jpop">JPOP</label>
+
+            <input type="radio" name="genre" id="jazz" value="jazz">
+            <label for="jazz">Jazz</label>
+         </div>
+
+         <!-- Checkbox Button-->
+          <div>
+            <p>Please choose your favorite food/s:</p>
+            <input type="checkbox" name="food" id="ramen" value="ramen">
+            <label for="ramen">Ramen</label>
+
+            <input type="checkbox" name="food" id="curry" value="curry">
+            <label for="curry">Curry</label>
+
+            <input type="checkbox" name="food" id="sushi" value="sushi">
+            <label for="sushi">Sushi</label>
+          </div>
+
+          <!-- Drowpdown list box -->
+           <br>
+           <label for="device">Waht is your device?</label>
+           <select name="device" id="device">
+                <option value="macbook">Macbook</option>
+                <option value="ipad">Ipad</option>
+                <option value="iphone">Iphone</option>
+                <option value="android phone">Android Phone</option>
+           </select>
+
+           <br>
+           <!-- Dropdown List box--multiple select -->
+            <label for="">Select a car</label>
+            <select name="car" id="car" multiple>
+                <option value="honda">Honda</option>
+                <option value="suzuki">Suzuki</option>
+                <option value="tesla">Tesla</option>
+                <option value="nissan">Nissan</option>
+                <option value="byd">BYD</option>
+            </select>
+
+            <br>
+            <!-- Upload File box -->
+             <label for="photo">Upload your photo:</label>
+             <input type="file" name="photo" id="photo">
+
+
+
+        <br>
+        <!-- buttons -->
+
+         <input type="submit" name="submit" value="Send">
+
+         <button type="submit" name="submit">OK</button>
+
+         <input type="reset" name="reset">
+    </form>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+<body>
+    <div>
+        <h1>Html Forms</h1>
+
+        <form action="#" method="#">
+            <label for="first-name">First Name</label> <br>
+            <input type="text" name="first_name" id="first-name" required placeholder="John" size="6">
+            <!-- id = identity (for the browser)
+                 name = data name (for the server $_POST['first_name'])    
+            -->
+
+            <br>
+
+            <label for="last-name">Last Name</label> <br>
+            <input type="text" name="last_name" id="last-name" maxlength="15" minlength="2" placeholder="Doe">
+
+            <br>
+
+            <label for="password">Password</label> <br>
+            <input type="password" name="password" id="password" placeholder="password  at least 8 char.">
+
+            <br>
+            
+            <label for="age">Age</label> <br>
+            <input type="number" name="age" id="age" max="70" min="18">
+
+            <br>
+
+            <label for="birthday">Birthday</label> <br>
+            <input type="date" name="birthday" id="birthday">
+
+            <br>
+
+            <label for="email">Email</label> <br>
+            <input type="email" name="email" id="email">
+
+            <br>
+
+            <label for="comments">Comments</label> <br>
+            <textarea name="comments" id="comments" cols="60" rows="10" placeholder="Type your comments here."></textarea>
+
+            <br>
+
+            <p>Please select your favorite music genre:</p>
+            <input type="radio" name="music" id="rock" value="rock">
+            <label for="rock">Rock</label>
+
+            <input type="radio" name="music" id="pop" value="pop">
+            <label for="pop">Pop</label>
+
+            <input type="radio" name="music" id="jazz" value="jazz">
+            <label for="jazz">Jazz</label>
+
+            <br>
+            
+            <p>Please select your favorite food:</p>
+            <input type="checkbox" name="food" id="ramen" value="ramen">
+            <label for="ramen">Ramen</label>
+
+            <input type="checkbox" name="food" id="sushi" value="sushi">
+            <label for="sushi">Sushi</label>
+
+            <input type="checkbox" name="food" id="curry" value="curry">
+            <label for="curry">Curry</label>
+
+            <br>
+
+            <label for="device">What is your device?</label> <br>
+            <select name="device" id="device">
+                <option value="macbook">Macbook</option>
+                <option value="ipad">Ipad</option>
+                <option value="iphone">Iphone</option>
+            </select>
+
+            <br>
+            <label for="car">Select a car</label> <br>
+            <select name="car" id="car" multiple>
+                <option value="toyota">Toyota</option>
+                <option value="nissan">Nissan</option>
+                <option value="honda">Honda</option>
+            </select>
+
+            <br>
+
+            <!-- upload file -->
+             <label for="photo">Upload your photo:</label>
+             <input type="file" name="photo" id="photo">
+
+            <br>
+            <!-- buttons -->
+             <input type="submit" name="btn_send" value="SEND">
+            
+            <button type="submit" name="btn_submit">Submit</button>
+
+            <input type="reset" name="clear">
+        </form>
+    </div>
+</body>
+</html>
